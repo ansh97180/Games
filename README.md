@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Saras Open World
 
 **Build 0.1.0 — first playable browser milestone**
@@ -74,3 +75,6 @@ No marketplace models, ripped characters, external textures or paid assets are b
 - `src/ui`: state-driven HUD and phone/dialog views.
 
 See `docs/` for the architecture, preservation note, performance budgets, asset status, roadmap and acceptance tests.
+=======
+# Games
+>>>>>>> 04aeb84f950ad25e15b1b60c695f0805333ba5ba
