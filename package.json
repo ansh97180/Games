@@ -1,0 +1,25 @@
+{
+  "name": "saras-open-world",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Saras Open World \u2014 browser-first real-time life simulation prototype",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --experimental-transform-types --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

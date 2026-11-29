@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111a21" />
+    <meta name="description" content="Saras Open World — a browser-first living city simulation." />
+    <title>Saras Open World</title>
+  </head>
+  <body>
+    <div id="game-root">
+      <canvas id="game-canvas" aria-label="Saras Open World 3D game"></canvas>
+      <div id="vignette"></div>
+      <header id="top-hud" class="hud-panel">
+        <div class="brand-mark"><span class="brand-dot"></span><span>SARAS <b>OPEN WORLD</b></span></div>
+        <div class="world-readout">
+          <span id="clock-readout">DAY 01 · 08:00</span>
+          <span class="readout-separator"></span>
+          <span id="weather-readout">☀ CLEAR</span>
+          <span class="readout-separator"></span>
+          <span id="district-readout">CENTRAL DISTRICT</span>
+        </div>
+        <div class="wallet-readout"><span class="wallet-icon">₹</span><span id="wallet-readout">500</span></div>
+      </header>
+      <div id="crosshair" aria-hidden="true"><i></i><i></i></div>
+      <div id="interaction-prompt" class="hud-panel" hidden></div>
+      <div id="toast" role="status" aria-live="polite"></div>
+      <div id="bottom-hud">
+        <div class="control-hint"><kbd>W A S D</kbd><span>MOVE</span><kbd>MOUSE</kbd><span>LOOK</span><kbd>E</kbd><span>INTERACT</span></div>
+        <div id="performance-readout">-- FPS · -- TRIANGLES</div>
+      </div>
+      <div id="mobile-controls">
+        <div id="move-stick" aria-label="Movement joystick"><div id="move-stick-knob"></div></div>
+        <div class="mobile-side-controls">
+          <button id="mobile-phone" class="round-control" aria-label="Open phone">▣</button>
+          <button id="mobile-interact" class="action-control">INTERACT</button>
+        </div>
+      </div>
+      <div id="utility-controls">
+        <button id="phone-button" class="utility-button" title="Phone (M)">▣ <span>PHONE</span></button>
+        <button id="weather-button" class="utility-button" title="Change weather">☼ <span>WEATHER</span></button>
+        <button id="save-button" class="utility-button" title="Save game">↓ <span>SAVE</span></button>
+      </div>
+      <section id="phone-panel" class="glass-panel" hidden>
+        <div class="phone-top"><span>◉ SARAS MOBILE</span><button id="phone-close" aria-label="Close phone">×</button></div>
+        <nav class="phone-tabs">
+          <button data-phone-tab="map" class="active">MAP</button>
+          <button data-phone-tab="wallet">WALLET</button>
+          <button data-phone-tab="inventory">BAG</button>
+        </nav>
+        <div id="phone-content"></div>
+      </section>
+      <section id="dialog-panel" class="glass-panel" hidden>
+        <div class="dialog-eyebrow" id="dialog-eyebrow">HOTEL RECEPTION</div>
+        <h2 id="dialog-title">Welcome to the hotel</h2>
+        <p id="dialog-copy">How can we help you today?</p>
+        <div id="dialog-actions"></div>
+        <button id="dialog-close" class="text-button">CLOSE</button>
+      </section>
+      <section id="start-screen">
+        <div class="start-card">
+          <div class="start-kicker"><span class="brand-dot"></span> A LIVING CITY, IN REAL TIME</div>
+          <h1>SARAS<br /><em>OPEN WORLD</em></h1>
+          <p class="start-description">A first-person city life simulation. Walk the streets, enter the hotel, meet its people and explore a world that moves with its own clock.</p>
+          <button id="start-button" class="primary-button">ENTER THE CITY <span>↗</span></button>
+          <div class="start-footer"><span>WASD / JOYSTICK TO MOVE</span><span>MOUSE / TOUCH TO LOOK</span></div>
+        </div>
+        <div class="start-version">BUILD 0.1.0 · FIRST PLAYABLE MILESTONE</div>
+      </section>
+      <div id="loading-screen"><div class="loading-mark">S</div><div class="loading-track"><i></i></div><span>BUILDING THE CITY</span></div>
+      <div id="error-screen" hidden></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
